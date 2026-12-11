@@ -440,9 +440,13 @@ main.center {
     line-height: 3rem;
 }
 
+/* 首页导航右侧的实时日期时间 */
 #date-time {
+    text-align: right;
+    padding: 6px 12px 0;
     font-size: 0.9rem;
-    color: hsl(90, 12%, 55%);
+    color: hsl(150, 30%, 32%);
+    background-color: hsl(85, 80%, 90%);
 }
 
 #user h3 {
